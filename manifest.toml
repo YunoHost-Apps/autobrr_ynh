@@ -7,7 +7,7 @@ name = "Autobrr"
 description.en = "Easy to use download automation for torrents and usenet"
 description.fr = "Automatisation de téléchargement pour les torrents et Usenet"
 
-version = "1.92.0~ynh1"
+version = "1.94.0~ynh1"
 
 maintainers = []
 
@@ -46,12 +46,12 @@ ram.runtime = "50M"
     [resources.sources]
 
     [resources.sources.main]
-    amd64.url = "https://github.com/autobrr/autobrr/releases/download/v1.92.0/autobrr_1.92.0_linux_x86_64.tar.gz"
-    amd64.sha256 = "ca210f9516cd4232766b4f5526505faad123dc2e52510cbf83a884039b6a9420"
-    arm64.url = "https://github.com/autobrr/autobrr/releases/download/v1.92.0/autobrr_1.92.0_linux_arm64.tar.gz"
-    arm64.sha256 = "fed99e4d4c6d6f9c8f20efa25c6249c666fa7a9567e06366f15e2f3d47d3a481"
-    armhf.url = "https://github.com/autobrr/autobrr/releases/download/v1.92.0/autobrr_1.92.0_linux_arm.tar.gz"
-    armhf.sha256 = "5bba359b4d5659549d2c3d8c9c752b95e4edc2eb2f288170c25e599359481a90"
+    amd64.url = "https://github.com/autobrr/autobrr/releases/download/v1.94.0/autobrr_1.94.0_linux_x86_64.tar.gz"
+    amd64.sha256 = "d261e8eaefac90ce074a49cc4063353415ca576f8fa4ad26336ae650de1df44d"
+    arm64.url = "https://github.com/autobrr/autobrr/releases/download/v1.94.0/autobrr_1.94.0_linux_arm64.tar.gz"
+    arm64.sha256 = "9161849f9f3c730d81bf35d97401c982d2ebdff1dd392c0082a61bf48fd34643"
+    armhf.url = "https://github.com/autobrr/autobrr/releases/download/v1.94.0/autobrr_1.94.0_linux_arm.tar.gz"
+    armhf.sha256 = "ee378e4ec46cbe3dc07e2541f460a37b4f4977f71ea5b7dfcafe8cb3e0e5a076"
     in_subdir = false
     extract = true
     autoupdate.strategy = "latest_github_release"
